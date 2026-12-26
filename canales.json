@@ -34,7 +34,7 @@
     "group_title": "General",
     "source": "https://iptv-org.github.io/iptv/countries/pe.m3u",
     "get_m3u8": "iptv",
-    "stream_url": "http://190.93.224.42/ATV/index.m3u8"
+    "stream_url": "http://38.250.174.39:8199/play/a03x/index.m3u8"
   },
   {
     "nombre": "Bethel TV",
@@ -61,7 +61,7 @@
     "group_title": "General",
     "source": "https://iptv-org.github.io/iptv/countries/pe.m3u",
     "get_m3u8": "iptv",
-    "stream_url": "http://181.224.200.5:2277/play/a0dx/index.m3u8"
+    "stream_url": "http://38.250.174.39:8199/play/a03n/index.m3u8"
   },
   {
     "nombre": "Willax TV",
